@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery 10 Nhân Vật — TikTok Anime POV</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181b24;
+      --surface-2: #1e2330;
+      --surface-hover: #242a3a;
+      --border: #2a3040;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.16);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .stat-pill strong {
+      color: var(--text);
+    }
+
+    .stat-pill.ready strong {
+      color: #4ade80;
+    }
+
+    .stat-pill.pending strong {
+      color: #fbbf24;
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 4px;
+    }
+
+    .btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+    }
+
+    .btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #fde68a;
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .pill-count {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .btn.active .pill-count {
+      color: #fcd34d;
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-label input {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    /* Sections */
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .episode-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .episode-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-left: 12px;
+      border-left: 4px solid var(--ep-color, var(--accent));
+    }
+
+    .episode-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .episode-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .episode-progress {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .episode-progress.has-any {
+      background: var(--green-soft);
+      border-color: rgba(34, 197, 94, 0.45);
+      color: #86efac;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--ep-color, var(--accent));
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #0a0c12;
+      overflow: hidden;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .thumb-wrap img {
+      transform: scale(1.025);
+    }
+
+    .placeholder {
+      width: 100%;
+      height: 100%;
+      padding: 46px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        radial-gradient(circle at 85% 15%, var(--ep-glow, rgba(245, 158, 11, 0.18)), transparent 55%),
+        linear-gradient(160deg, #151925 0%, #0d1018 100%);
+    }
+
+    .placeholder-num {
+      font-size: 2.2rem;
+      font-weight: 800;
+      line-height: 1;
+      opacity: 0.24;
+      letter-spacing: -0.04em;
+    }
+
+    .placeholder-mid {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .placeholder-quote {
+      font-size: 0.84rem;
+      color: #e5e7eb;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 10px;
+      line-height: 1.45;
+    }
+
+    .placeholder-hint {
+      font-size: 0.74rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    .copy-mini-btn {
+      align-self: flex-start;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .copy-mini-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: var(--ep-color, var(--accent));
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(15, 17, 23, 0.82);
+      backdrop-filter: blur(6px);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .badge.pending {
+      color: #fde68a;
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .tiktok-overlay {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 18%;
+      background: rgba(0, 0, 0, 0.68);
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 8px;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+      display: none;
+      z-index: 2;
+    }
+
+    body.show-overlay .tiktok-overlay.has-text {
+      display: block;
+    }
+
+    .card-body {
+      padding: 11px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .card-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .card-meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 56px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+    }
+
+    /* Lightbox / Detail Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 11, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 64px;
+      z-index: 1000;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      justify-content: center;
+      gap: 24px;
+      max-width: 1100px;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .lightbox-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .lightbox-img {
+      max-height: 82vh;
+      max-width: min(440px, 82vw);
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      display: block;
+    }
+
+    .lightbox-pending {
+      width: min(340px, 80vw);
+      aspect-ratio: 9 / 16;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      background: linear-gradient(160deg, #171c29 0%, #0d1018 100%);
+    }
+
+    .lightbox-pending strong {
+      font-size: 1rem;
+      color: #fde68a;
+    }
+
+    .lightbox-pending code {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 6px 10px;
+      border-radius: 8px;
+      word-break: break-all;
+    }
+
+    .lightbox-info {
+      flex: 1;
+      min-width: 280px;
+      max-width: 480px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 82vh;
+    }
+
+    .lightbox-info h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .lightbox-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .info-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .info-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    .info-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: #e5e7eb;
+    }
+
+    .prompt-box {
+      max-height: 260px;
+      overflow-y: auto;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      color: #d1d5db;
+      white-space: pre-wrap;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #111827;
+      border: none;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+    }
+
+    .lightbox-btn {
+      position: fixed;
+      background: rgba(24, 27, 36, 0.9);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      z-index: 1010;
+    }
+
+    .lightbox-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+
+    .btn-close {
+      top: 16px;
+      right: 16px;
+    }
+
+    .btn-prev {
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .btn-next {
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    @media (max-width: 640px) {
+      .lightbox {
+        padding: 16px;
+      }
+      .btn-prev,
+      .btn-next {
+        top: auto;
+        bottom: 14px;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>TikTok Anime POV — 10 Thành Viên Băng Mũ Rơm</h1>
+        <p class="subtitle">
+          Xem toàn bộ ảnh đã tạo &amp; danh sách 80 slide của đủ 10 nhân vật (tự động nhận ảnh mới khi lưu đúng tên file vào thư mục rồi bấm F5)
+        </p>
+      </div>
+      <div class="stats" id="statsBar"></div>
+    </header>
+
+    <div class="controls">
+      <div class="filters" id="characterFilters"></div>
+      <div class="toolbar">
+        <div class="filters" id="statusFilters"></div>
+        <label class="toggle-label">
+          <input type="checkbox" id="toggleOverlay" />
+          Hiện chữ TikTok trên ảnh
+        </label>
+      </div>
+    </div>
+
+    <main class="sections" id="sections"></main>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-btn btn-close" id="btnClose" title="Đóng (Esc)" aria-label="Đóng">&times;</button>
+    <button class="lightbox-btn btn-prev" id="btnPrev" title="Slide trước (←)" aria-label="Slide trước">&#8249;</button>
+    <button class="lightbox-btn btn-next" id="btnNext" title="Slide sau (→)" aria-label="Slide sau">&#8250;</button>
+
+    <div class="lightbox-panel">
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <div class="lightbox-info">
+        <div>
+          <h2 id="lightboxTitle"></h2>
+          <p class="lightbox-sub" id="lightboxSub"></p>
+        </div>
+        <div class="info-block" id="overlayBlock">
+          <span class="info-label">Chữ TikTok</span>
+          <div class="info-box" id="lightboxCaption"></div>
+        </div>
+        <div class="info-block" id="promptBlock">
+          <span class="info-label">Prompt v2 (dùng để tạo ảnh)</span>
+          <div class="info-box prompt-box" id="lightboxPrompt"></div>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="btn-primary" id="btnCopyPrompt">Copy Prompt v2</button>
+          <span class="lightbox-sub" id="lightboxCounter" style="align-self: center; margin-left: auto;"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="prompts/straw_hat_10_prompts.js"></script>
+  <script>
+    const CHARACTER_COLORS = {
+      "01_luffy": { color: "#ef4444", glow: "rgba(239, 68, 68, 0.22)" },
+      "02_zoro": { color: "#22c55e", glow: "rgba(34, 197, 94, 0.22)" },
+      "03_nami": { color: "#f97316", glow: "rgba(249, 115, 22, 0.22)" },
+      "04_usopp": { color: "#eab308", glow: "rgba(234, 179, 8, 0.22)" },
+      "05_sanji": { color: "#3b82f6", glow: "rgba(59, 130, 246, 0.22)" },
+      "06_chopper": { color: "#f472b6", glow: "rgba(244, 114, 182, 0.22)" },
+      "07_robin": { color: "#a855f7", glow: "rgba(168, 85, 247, 0.22)" },
+      "08_franky": { color: "#06b6d4", glow: "rgba(6, 182, 212, 0.22)" },
+      "09_brook": { color: "#cbd5e1", glow: "rgba(203, 213, 225, 0.2)" },
+      "10_jinbe": { color: "#14b8a6", glow: "rgba(20, 184, 166, 0.22)" },
+      "style_test": { color: "#f59e0b", glow: "rgba(245, 158, 11, 0.22)" }
+    };
+
+    const STYLE_TEST_GROUP = {
+      id: "style_test",
+      shortLabel: "Style Test",
+      heading: "Thử Nghiệm Phong Cách — POV Luffy",
+      meta: "So sánh 4 phong cách hình ảnh & bản test đầu tàu cũ (Style #2 được chốt làm chuẩn toàn series)",
+      color: CHARACTER_COLORS.style_test.color,
+      glow: CHARACTER_COLORS.style_test.glow,
+      isStyleTest: true,
+      items: [
+        {
+          src: "luffy_style_test/2_cinematic.jpg",
+          slideLabel: "Chuẩn #2",
+          title: "Style #2 — Điện ảnh Live-Action Hollywood (Chuẩn Series)",
+          overlay: "",
+          prompt: "",
+          hasImage: true
+        },
+        {
+          src: "luffy_style_test/1_photorealistic.jpg",
+          slideLabel: "Test #1",
+          title: "Style #1 — Tả thực đời thật (GoPro POV)",
+          overlay: "",
+          prompt: "",
+          hasImage: true
+        },
+        {
+          src: "luffy_style_test/3_unreal3d.jpg",
+          slideLabel: "Test #3",
+          title: "Style #3 — 3D Game thế hệ mới (Unreal Engine 5)",
+          overlay: "",
+          prompt: "",
+          hasImage: true
+        },
+        {
+          src: "luffy_style_test/4_semi_realistic_anime.jpg",
+          slideLabel: "Test #4",
+          title: "Style #4 — Bán tả thực Anime",
+          overlay: "",
+          prompt: "",
+          hasImage: true
+        },
+        {
+          src: "luffy_style_test/01_going_merry_bow_old.jpg",
+          slideLabel: "Old Test",
+          title: "Bản test đầu tàu Going Merry cũ (Vòng 1)",
+          overlay: "",
+          prompt: "",
+          hasImage: true
+        }
+      ]
+    };
+
+    const cleanTitle = (raw) => String(raw || "").replace(/[*`]/g, "").trim();
+
+    const buildGroups = () => {
+      const catalog = window.STRAW_HAT_CATALOG;
+      const groups = [];
+
+      if (catalog && Array.isArray(catalog.episodes)) {
+        catalog.episodes.forEach((ep) => {
+          const epNum = String(ep.episodeNumber).padStart(2, "0");
+          const palette = CHARACTER_COLORS[ep.id] || {
+            color: "#f59e0b",
+            glow: "rgba(245, 158, 11, 0.2)"
+          };
+          const shortName = ep.member.split(" ").pop().replace(/[()]/g, "");
+
+          groups.push({
+            id: ep.id,
+            shortLabel: `${epNum} ${shortName === "Sogeking" ? "Usopp" : shortName}`,
+            heading: `Tập ${epNum} — ${ep.member}`,
+            meta: `${ep.role} · Tầm mắt ${ep.eyeHeightCm} cm · ${ep.ship} · Thư mục: ${ep.folder}/`,
+            color: palette.color,
+            glow: palette.glow,
+            isStyleTest: false,
+            items: (ep.slides || []).map((slide) => {
+              const sNum = String(slide.slideNumber).padStart(2, "0");
+              return {
+                groupId: ep.id,
+                groupHeading: `Tập ${epNum} — ${ep.member}`,
+                src: slide.relativePath,
+                slideLabel: `Slide ${sNum}`,
+                slideNum: sNum,
+                title: `Slide ${sNum} — ${cleanTitle(slide.title)}`,
+                overlay: slide.tiktokOverlay || "",
+                prompt: slide.promptV2 || "",
+                hasImage: slide.status === "rendered_v2",
+                color: palette.color,
+                glow: palette.glow
+              };
+            })
+          });
+        });
+      }
+
+      groups.push({
+        ...STYLE_TEST_GROUP,
+        items: STYLE_TEST_GROUP.items.map((item) => ({
+          ...item,
+          groupId: STYLE_TEST_GROUP.id,
+          groupHeading: STYLE_TEST_GROUP.heading,
+          color: STYLE_TEST_GROUP.color,
+          glow: STYLE_TEST_GROUP.glow
+        }))
+      });
+
+      return groups;
+    };
+
+    const groups = buildGroups();
+    const allItems = groups.flatMap((g) => g.items);
+
+    let activeGroupId = "all";
+    let activeStatus = "all"; // all | ready | pending
+    let visibleItems = [];
+    let currentLightboxIndex = -1;
+
+    const statsBarEl = document.getElementById("statsBar");
+    const characterFiltersEl = document.getElementById("characterFilters");
+    const statusFiltersEl = document.getElementById("statusFilters");
+    const sectionsEl = document.getElementById("sections");
+    const toggleOverlayEl = document.getElementById("toggleOverlay");
+
+    const lightboxEl = document.getElementById("lightbox");
+    const lightboxStageEl = document.getElementById("lightboxStage");
+    const lightboxTitleEl = document.getElementById("lightboxTitle");
+    const lightboxSubEl = document.getElementById("lightboxSub");
+    const overlayBlockEl = document.getElementById("overlayBlock");
+    const lightboxCaptionEl = document.getElementById("lightboxCaption");
+    const promptBlockEl = document.getElementById("promptBlock");
+    const lightboxPromptEl = document.getElementById("lightboxPrompt");
+    const btnCopyPromptEl = document.getElementById("btnCopyPrompt");
+    const lightboxCounterEl = document.getElementById("lightboxCounter");
+
+    const copyText = async (text, buttonEl, defaultLabel) => {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          throw new Error("fallback");
+        }
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+
+      if (buttonEl) {
+        buttonEl.textContent = "Đã copy ✓";
+        setTimeout(() => {
+          buttonEl.textContent = defaultLabel;
+        }, 1600);
+      }
+    };
+
+    const matchesStatus = (item) => {
+      if (activeStatus === "ready") return item.hasImage;
+      if (activeStatus === "pending") return !item.hasImage;
+      return true;
+    };
+
+    const renderStats = () => {
+      const episodeItems = groups
+        .filter((g) => !g.isStyleTest)
+        .flatMap((g) => g.items);
+      const readySlides = episodeItems.filter((i) => i.hasImage).length;
+      const pendingSlides = episodeItems.length - readySlides;
+      const readyTotal = allItems.filter((i) => i.hasImage).length;
+
+      statsBarEl.innerHTML = `
+        <span class="stat-pill ready">Đã có ảnh: <strong>${readyTotal}</strong> (${readySlides}/${episodeItems.length} slide + ${readyTotal - readySlides} test)</span>
+        <span class="stat-pill pending">Chờ tạo ảnh: <strong>${pendingSlides}</strong></span>
+      `;
+    };
+
+    const renderCharacterFilters = () => {
+      characterFiltersEl.innerHTML = "";
+
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.className = "btn" + (activeGroupId === "all" ? " active" : "");
+      allBtn.innerHTML = `Tất cả 10 nhân vật <span class="pill-count">(${allItems.length})</span>`;
+      allBtn.addEventListener("click", () => {
+        activeGroupId = "all";
+        render();
+      });
+      characterFiltersEl.appendChild(allBtn);
+
+      groups.forEach((group) => {
+        const readyCount = group.items.filter((i) => i.hasImage).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn" + (activeGroupId === group.id ? " active" : "");
+        const countLabel = group.isStyleTest
+          ? `(${readyCount})`
+          : `(${readyCount}/${group.items.length})`;
+        btn.innerHTML = `<span class="dot" style="background:${group.color}"></span>${group.shortLabel} <span class="pill-count">${countLabel}</span>`;
+        btn.addEventListener("click", () => {
+          activeGroupId = group.id;
+          render();
+        });
+        characterFiltersEl.appendChild(btn);
+      });
+    };
+
+    const renderStatusFilters = () => {
+      const scopedItems =
+        activeGroupId === "all"
+          ? allItems
+          : (groups.find((g) => g.id === activeGroupId)?.items || []);
+      const readyCount = scopedItems.filter((i) => i.hasImage).length;
+      const pendingCount = scopedItems.length - readyCount;
+
+      const options = [
+        { id: "all", label: `Tất cả trạng thái (${scopedItems.length})` },
+        { id: "ready", label: `Đã có ảnh (${readyCount})` },
+        { id: "pending", label: `Chờ tạo ảnh (${pendingCount})` }
+      ];
+
+      statusFiltersEl.innerHTML = "";
+      options.forEach((opt) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn" + (activeStatus === opt.id ? " active" : "");
+        btn.textContent = opt.label;
+        btn.addEventListener("click", () => {
+          activeStatus = opt.id;
+          render();
+        });
+        statusFiltersEl.appendChild(btn);
+      });
+    };
+
+    const renderSections = () => {
+      sectionsEl.innerHTML = "";
+      visibleItems = [];
+
+      const targetGroups =
+        activeGroupId === "all"
+          ? groups
+          : groups.filter((g) => g.id === activeGroupId);
+
+      targetGroups.forEach((group) => {
+        const filtered = group.items.filter(matchesStatus);
+        if (filtered.length === 0) return;
+
+        const section = document.createElement("section");
+        section.className = "episode-section";
+        section.style.setProperty("--ep-color", group.color);
+        section.style.setProperty("--ep-glow", group.glow);
+
+        const readyCount = group.items.filter((i) => i.hasImage).length;
+
+        const header = document.createElement("div");
+        header.className = "episode-header";
+        header.innerHTML = `
+          <div>
+            <h2 class="episode-title">${group.heading}</h2>
+            <p class="episode-meta">${group.meta}</p>
+          </div>
+          <span class="episode-progress ${readyCount > 0 ? "has-any" : ""}">
+            ${readyCount}/${group.items.length} ảnh đã có
+          </span>
+        `;
+        section.appendChild(header);
+
+        const grid = document.createElement("div");
+        grid.className = "grid";
+
+        filtered.forEach((item) => {
+          const itemIndex = visibleItems.length;
+          visibleItems.push(item);
+
+          const card = document.createElement("article");
+          card.className = "card";
+          card.addEventListener("click", () => openLightbox(itemIndex));
+
+          const thumbWrap = document.createElement("div");
+          thumbWrap.className = "thumb-wrap";
+
+          const badge = document.createElement("span");
+          badge.className = "badge" + (item.hasImage ? "" : " pending");
+          badge.textContent = item.hasImage
+            ? `${item.slideLabel} · Đã có ảnh`
+            : `${item.slideLabel} · Chờ tạo ảnh`;
+          thumbWrap.appendChild(badge);
+
+          if (item.hasImage) {
+            const img = document.createElement("img");
+            img.src = item.src;
+            img.alt = item.title;
+            img.loading = "lazy";
+            thumbWrap.appendChild(img);
+
+            if (item.overlay) {
+              const overlay = document.createElement("div");
+              overlay.className = "tiktok-overlay has-text";
+              overlay.textContent = item.overlay;
+              thumbWrap.appendChild(overlay);
+            }
+          } else {
+            const ph = document.createElement("div");
+            ph.className = "placeholder";
+
+            const num = document.createElement("div");
+            num.className = "placeholder-num";
+            num.textContent = item.slideNum || "—";
+
+            const mid = document.createElement("div");
+            mid.className = "placeholder-mid";
+
+            if (item.overlay) {
+              const quote = document.createElement("div");
+              quote.className = "placeholder-quote";
+              quote.textContent = `“${item.overlay}”`;
+              mid.appendChild(quote);
+            }
+
+            const hint = document.createElement("div");
+            hint.className = "placeholder-hint";
+            hint.textContent = `Lưu ảnh vào: ${item.src}`;
+            mid.appendChild(hint);
+
+            ph.appendChild(num);
+            ph.appendChild(mid);
+
+            if (item.prompt) {
+              const copyBtn = document.createElement("button");
+              copyBtn.type = "button";
+              copyBtn.className = "copy-mini-btn";
+              copyBtn.textContent = "Copy Prompt v2";
+              copyBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                copyText(item.prompt, copyBtn, "Copy Prompt v2");
+              });
+              ph.appendChild(copyBtn);
+            }
+
+            thumbWrap.appendChild(ph);
+          }
+
+          const body = document.createElement("div");
+          body.className = "card-body";
+
+          const title = document.createElement("div");
+          title.className = "card-title";
+          title.textContent = item.title;
+
+          const meta = document.createElement("div");
+          meta.className = "card-meta";
+          meta.textContent = item.src;
+
+          body.appendChild(title);
+          body.appendChild(meta);
+          card.appendChild(thumbWrap);
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
+
+        section.appendChild(grid);
+        sectionsEl.appendChild(section);
+      });
+
+      if (visibleItems.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty-state";
+        empty.textContent = "Không có mục nào khớp với bộ lọc hiện tại.";
+        sectionsEl.appendChild(empty);
+      }
+    };
+
+    const updateLightbox = () => {
+      const item = visibleItems[currentLightboxIndex];
+      if (!item) return;
+
+      lightboxStageEl.innerHTML = "";
+      if (item.hasImage) {
+        const img = document.createElement("img");
+        img.className = "lightbox-img";
+        img.src = item.src;
+        img.alt = item.title;
+        lightboxStageEl.appendChild(img);
+
+        if (item.overlay) {
+          const ov = document.createElement("div");
+          ov.className = "tiktok-overlay has-text";
+          ov.textContent = item.overlay;
+          lightboxStageEl.appendChild(ov);
+        }
+      } else {
+        const pending = document.createElement("div");
+        pending.className = "lightbox-pending";
+        pending.innerHTML = `
+          <strong>Chưa có file ảnh cho slide này</strong>
+          <span class="lightbox-sub">Sau khi tạo ảnh tỉ lệ 9:16 từ Prompt v2 bên cạnh, lưu đúng tên file sau rồi bấm F5:</span>
+          <code>${item.src}</code>
+        `;
+        lightboxStageEl.appendChild(pending);
+      }
+
+      lightboxTitleEl.textContent = item.title;
+      lightboxSubEl.textContent = `${item.groupHeading} · ${item.src}`;
+      lightboxCounterEl.textContent = `${currentLightboxIndex + 1} / ${visibleItems.length}`;
+
+      if (item.overlay) {
+        overlayBlockEl.style.display = "flex";
+        lightboxCaptionEl.textContent = item.overlay;
+      } else {
+        overlayBlockEl.style.display = "none";
+      }
+
+      if (item.prompt) {
+        promptBlockEl.style.display = "flex";
+        lightboxPromptEl.textContent = item.prompt;
+        btnCopyPromptEl.style.display = "inline-block";
+        btnCopyPromptEl.textContent = "Copy Prompt v2";
+      } else {
+        promptBlockEl.style.display = "none";
+        btnCopyPromptEl.style.display = "none";
+      }
+    };
+
+    const openLightbox = (index) => {
+      currentLightboxIndex = index;
+      updateLightbox();
+      lightboxEl.classList.add("open");
+      lightboxEl.setAttribute("aria-hidden", "false");
+    };
+
+    const closeLightbox = () => {
+      lightboxEl.classList.remove("open");
+      lightboxEl.setAttribute("aria-hidden", "true");
+    };
+
+    const stepLightbox = (delta) => {
+      if (visibleItems.length === 0) return;
+      currentLightboxIndex =
+        (currentLightboxIndex + delta + visibleItems.length) % visibleItems.length;
+      updateLightbox();
+    };
+
+    document.getElementById("btnClose").addEventListener("click", closeLightbox);
+    document.getElementById("btnPrev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("btnNext").addEventListener("click", () => stepLightbox(1));
+
+    btnCopyPromptEl.addEventListener("click", () => {
+      const item = visibleItems[currentLightboxIndex];
+      if (item && item.prompt) {
+        copyText(item.prompt, btnCopyPromptEl, "Copy Prompt v2");
+      }
+    });
+
+    lightboxEl.addEventListener("click", (e) => {
+      if (e.target === lightboxEl) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightboxEl.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    toggleOverlayEl.addEventListener("change", () => {
+      document.body.classList.toggle("show-overlay", toggleOverlayEl.checked);
+    });
+
+    const probeAllImages = async () => {
+      let changed = false;
+      await Promise.all(
+        allItems.map(
+          (item) =>
+            new Promise((resolve) => {
+              const tester = new Image();
+              tester.onload = () => {
+                if (!item.hasImage) {
+                  item.hasImage = true;
+                  changed = true;
+                }
+                resolve();
+              };
+              tester.onerror = () => {
+                if (item.hasImage) {
+                  item.hasImage = false;
+                  changed = true;
+                }
+                resolve();
+              };
+              tester.src = item.src;
+            })
+        )
+      );
+      if (changed) render();
+    };
+
+    const render = () => {
+      renderStats();
+      renderCharacterFilters();
+      renderStatusFilters();
+      renderSections();
+    };
+
+    render();
+    probeAllImages();
+  </script>
+</body>
+</html>

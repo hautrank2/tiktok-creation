@@ -1,105 +1,117 @@
-# Tập 1: POV Monkey D. Luffy — Tàu Going Merry (Pre-Timeskip)
+# Tập 01: POV Monkey D. Luffy — Tàu Going Merry (Pre-Timeskip)
 
-* **Nền tảng:** TikTok Photo Mode (dọc **9:16**)
-* **Phong cách:** **Điện ảnh Live-Action Hollywood (Style #2)** — 35mm anamorphic film lens, ánh sáng điện ảnh (golden hour / teal & orange), xóa phông tự nhiên, film grain mịn, chất liệu tả thực.
-* **Giai đoạn nguyên tác:** **Pre-Timeskip (Tàu Going Merry)**
-* **Tiến độ hiện tại:** **4/8 slide đã hoàn tất** *(Slide 5–8 tạm dừng do giới hạn quota tạo ảnh tạm thời `HTTP 429`, sẽ chạy tiếp sau khi reset quota)*.
-
----
-
-## 1. Quy chuẩn nhận diện Luffy (Pre-Timeskip) xuyên suốt bộ ảnh
-
-* **Ngoại hình POV:** Bàn tay/cánh tay thiếu niên **17 tuổi**, rám nắng, săn chắc (không vẽ tay già/nhiều lông).
-* **Trang phục:** Áo gile đỏ không tay, quần đùi jean xanh viền lông trắng, dép cói xỏ ngón (zori), mũ rơm dải băng đỏ (chỉ lấp ló mặt dưới vành mũ ở mép trên khung hình).
-* **Tàu Going Merry:** Quy mô **tàu Caravel cỡ lớn** (cao 4–5m so với mặt nước), đầu cừu gỗ sơn trắng hơi tróc sơn biển với cặp sừng cong lớn, cột buồm xuyên qua phòng ăn, 3 cây quýt của Nami trên boong sau, tủ lạnh bị quấn xích sắt + ổ khóa.
-* **Đồng đội:** Không lộ mặt trực tiếp (chỉ xuất hiện qua đạo cụ/chi tiết như tay áo vest đen + khói thuốc của Sanji, vòng Log Pose của Nami, cốc gỗ cụng ly) để giữ nguyên chất POV và tránh sai tạo hình.
+* **Vị trí trong băng:** Thuyền trưởng (Captain — Thành viên #1)
+* **Giai đoạn nguyên tác:** **Pre-Timeskip — Tàu Going Merry** (East Blue → Skypiea → Enies Lobby)
+* **Định dạng:** TikTok Photo Mode **9:16** | **Phong cách:** **Hollywood Live-Action Cinematic (#2)** (xem quy chuẩn tại [`docs/STYLE_AND_POV_BIBLE.md`](../docs/STYLE_AND_POV_BIBLE.md) & [`docs/SHIP_CANON_REFERENCE.md`](../docs/SHIP_CANON_REFERENCE.md))
+* **Trạng thái sản xuất:** **HOÀN TẤT 8/8 SLIDE (SẴN SÀNG ĐĂNG TIKTOK!)** — Toàn bộ 8 ảnh đã được kiểm định trực quan từng khung hình chuẩn quang học mắt người 35mm, đồng nhất dàn diễn viên Live-Action (Zoro, Usopp, Chopper, Nami, Sanji) và chuẩn nguyên tác Going Merry.
 
 ---
 
-## 2. Gallery 4 Slide đã hoàn thành
+## 1. Quy chuẩn POV & Quang học riêng của Monkey D. Luffy
 
-### Slide 1 — "Ghế đặc quyền" trên đỉnh đầu cừu Going Merry
-* **File:** [01_going_merry_sheep_head.jpg](01_going_merry_sheep_head.jpg)
-* **Nội dung:** Luffy ngồi trực tiếp trên đầu/gáy con cừu gỗ trắng khổng lồ của Going Merry ở độ cao lớn phía trên mặt biển, tay trái bám chặt sừng cừu, tay phải giơ tảng thịt nướng có xương bốc khói, quần jean xanh viền trắng & dép cói thõng trên mặt sóng tung bọt trắng xóa.
-
-![Slide 1 - Ghế đặc quyền trên đầu cừu Going Merry](01_going_merry_sheep_head.jpg)
-
----
-
-### Slide 2 — Từ Tổ Quạ (Crow's Nest) nhìn xuống toàn cảnh tàu Going Merry
-* **File:** [02_crows_nest_going_merry.jpg](02_crows_nest_going_merry.jpg)
-* **Nội dung:** Góc nhìn từ độ cao cột buồm nhìn xuống toàn bộ thân tàu Caravel Going Merry cỡ lớn đang rẽ sóng biển xanh ngọc, cánh buồm trắng căng gió in cờ đầu lâu Mũ Rơm (Jolly Roger), **3 cây quýt trĩu quả của Nami** ở boong sau và đầu cừu trắng phía mũi tàu.
-
-![Slide 2 - Từ cột buồm nhìn xuống toàn cảnh Going Merry](02_crows_nest_going_merry.jpg)
+* **Tầm mắt & giải phẫu:** Thiếu niên **17 tuổi**, cao ~172cm; đôi tay & cánh tay gầy săn chắc, rám nắng biển, **da mịn trẻ trung** (*tuyệt đối không vẽ tay già hay nhiều lông*).
+* **Trang phục tiền cảnh:** Mép áo gile đỏ không tay (*sleeveless bright red vest*), quần đùi jean xanh xắn gấu viền trắng, dép cói xỏ ngón (*zori*) dây tối màu.
+* **Quy luật Mũ rơm (Chống lỗi UFO v1):**
+  * **Slide ngoài trời nắng / gió mạnh (Slide 1, 4, 5, 6):** Chỉ xuất hiện **viền tối mặt DƯỚI của vành mũ rơm cực mờ nhòe (*heavily out-of-focus dark backlit underside rim*)** sát mép trên 5–7% khung hình — **tuyệt đối KHÔNG thấy chóp mũ, KHÔNG thấy dải băng đỏ, KHÔNG có nơ đỏ!**
+  * **Slide leo cột buồm nhìn dốc / ăn trong phòng / tiệc đêm (Slide 2, 3, 7):** **Bỏ hẳn vành mũ** (mũ rơm đeo sau lưng bằng dây quai cổ — góc nhìn mắt người thoáng và chân thật 100%).
+* **Tàu Going Merry chuẩn SBS Vol. 11:** Tàu Caravel cao 4–5m so với sóng; đầu cừu gỗ trắng nhô ngang có cặp sừng xoắn gọn; **1 cột buồm chính duy nhất** mang Tổ Quạ; cabin đuôi tàu có **cần lái đầu cừu trắng (*whipstaff*)** bên trong & **3 cây quýt của Nami trên nóc cabin**; tủ đá/tủ lạnh hàng hải khóa xích + **bẫy chuột khổng lồ** của Sanji.
 
 ---
 
-### Slide 3 — Phòng ăn Going Merry & Chiếc tủ lạnh bị quấn xích khóa
-* **File:** [03_merry_dining_locked_fridge.jpg](03_merry_dining_locked_fridge.jpg)
-* **Nội dung:** Ngồi trước bàn gỗ đầy núi thịt nướng có xương, sườn nướng và hải sản bốc khói trong khoang ăn Going Merry; nổi bật với **cột buồm gỗ xuyên giữa phòng**, **tủ lạnh cổ màu kem bị quấn xích sắt & ổ khóa lớn** (chống Luffy ăn vụng), và thoáng thấy tay áo vest đen Sanji bưng thêm đĩa cùng làn khói thuốc.
+## 2. Gallery Trọn bộ 8/8 Slide Hoàn Thiện (Sẵn sàng đăng TikTok!)
 
-![Slide 3 - Phòng ăn Going Merry và tủ lạnh khóa xích](03_merry_dining_locked_fridge.jpg)
-
----
-
-### Slide 4 — Cưỡi cột nước *Knock Up Stream* bay thẳng lên Đảo Trên Trời (Skypiea)
-* **File:** [04_knock_up_stream_skypiea.jpg](04_knock_up_stream_skypiea.jpg)
-* **Nội dung:** Hai tay bám chặt cặp sừng gỗ ướt sũng của đầu cừu Going Merry khi cả con tàu lao thẳng lên cột nước biển khổng lồ **Knock Up Stream** xuyên vào tầng mây trắng rực nắng.
-
-![Slide 4 - Cưỡi cột nước Knock Up Stream lên Skypiea](04_knock_up_stream_skypiea.jpg)
-
----
-
-## 3. Kế hoạch & Prompt chi tiết cho 4 Slide còn lại (Slide 5–8)
-
-Các slide dưới đây đã được chuẩn hóa kịch bản & prompt để sinh ảnh đồng nhất 100% với 4 slide đầu ngay khi quota tạo ảnh reset:
-
-### Slide 5 — Tung đấm cao su *Gomu Gomu no Pistol* (`05_gomu_gomu_pistol.jpg`)
-* **Ý tưởng:** Góc nhìn hành động từ boong tàu Going Merry, cánh tay phải của Luffy kéo giãn dài tít tắp như cao su thật (kèm vệt gió & motion blur điện ảnh) tung cú đấm về phía chiến hạm Hải Quân ngoài biển.
-* **Prompt chuẩn:**
-  > 9:16 vertical Hollywood Live-Action cinematic photorealistic image (35mm anamorphic film lens, golden afternoon sunlight, teal-and-orange color grading, crisp motion blur, subtle film grain). Canon Pre-Timeskip First-Person POV of Monkey D. Luffy throwing a stretching rubber punch ("Gomu Gomu no Pistol") from the wooden deck of the Going Merry toward a distant wooden Marine warship. Close-up dark woven underside brim of straw hat framing the top edge. Right foreground: lean, tanned 17-year-old youthful right arm (hint of sleeveless bright red vest at lower-right corner) impossibly stretched 8 meters straight forward like taut living rubber ending in a clenched fist rocketing through fierce white air-vortex wind trails. Left hand braced near weathered wooden deck rail and ropes. Background: sparkling churning turquoise sea and a large white-and-blue wooden Marine battleship with seagull-emblem sails under golden clouds. Photorealistic blockbuster VFX still, no cartoon lines, no text, no watermarks.
-
-### Slide 6 — Ngắm tờ Lệnh Truy Nã `30,000,000` Belly ngược sáng hoàng hôn (`06_wanted_poster_sunset.jpg`)
-* **Ý tưởng:** Hai tay Luffy giơ tờ giấy truy nã nhàu nát (`WANTED — DEAD OR ALIVE — MONKEY D. LUFFY — ฿ 30,000,000-`, có thể đổi sang `100,000,000` nếu thích giai đoạn sau Alabasta) ngược sáng ánh nắng hoàng hôn rực rỡ xuyên qua thớ giấy trên boong tàu.
-* **Prompt chuẩn:**
-  > 9:16 vertical Hollywood Live-Action cinematic photorealistic image (35mm anamorphic film lens, blazing golden-hour ocean sunset, warm amber backlight, shallow depth of field, fine film grain). Canon Pre-Timeskip First-Person POV of Monkey D. Luffy standing on the tall wooden deck of the Going Merry holding up a slightly crumpled, salt-worn cream parchment WANTED poster with both lean tanned 17-year-old youthful hands, backlit by warm sunset rays shining through the textured paper fibers. The poster clearly reads "WANTED", "DEAD OR ALIVE", "MONKEY D. LUFFY", and "30,000,000" with a realistic vintage ink sketch of a grinning straw-hat boy. Underside brim of woven straw hat subtly frames the very top edge. Soft-focus sparkling golden sunset ocean horizon and wooden ship rigging in the background. Photorealistic live-action film still, no watermarks.
-
-### Slide 7 — Tiệc cụng ly cùng đồng đội dưới ánh đèn lồng & trời sao *(Ending vui vẻ)* (`07_crew_toast_night_deck.jpg`)
-* **Ý tưởng:** Cầm cốc gỗ sủi bọt giơ lên cụng với nhiều cốc gỗ của đồng đội trên boong tàu Going Merry ban đêm dưới ánh đèn lồng vàng ấm và trời sao — khéo léo cài cắm chi tiết nhận diện đồng đội (tay áo vest đen Sanji, vòng la bàn **Log Pose** trên cổ tay mảnh của Nami, bàn gỗ đầy xương thịt).
-* **Prompt chuẩn:**
-  > 9:16 vertical Hollywood Live-Action cinematic photorealistic image (35mm anamorphic film lens, warm glowing amber ship-lantern light contrasting against deep starry indigo ocean night sky, rich film grain, shallow depth of field). Canon Pre-Timeskip First-Person POV of Monkey D. Luffy celebrating on the wooden main deck of the Going Merry at night. Luffy's lean tanned 17-year-old right hand thrusts a huge foaming wooden pirate tankard mug forward to clink energetically in the center of the frame with 5 other wooden mugs reaching in from crewmates around the edges (one hand in a sharp black suit cuff, one slender wrist wearing a spherical glass Log Pose compass bracelet, splashes of amber drink catching warm lantern glow). Below on a rustic wooden barrel table are piles of roasted meat bones; above are glowing hanging oil lanterns, wooden mast rigging, and a starry night sky. Pure POV with no faces shown. Photorealistic live-action film still, no text, no watermarks.
-
-### Slide 8 — *[Bonus Ending cảm xúc]* Tiễn biệt tàu Going Merry giữa biển tuyết rơi (`08_bonus_farewell_going_merry.jpg`)
-* **Ý tưởng:** Đứng trên mạn gỗ của một con tàu khác giữa mặt biển đêm tĩnh lặng có tuyết rơi lất phất, bàn tay nắm chặt lan can ướt, nhìn hình bóng con tàu Going Merry (đầu cừu trắng quen thuộc) rực sáng trong ngọn lửa vàng ấm áp phản chiếu xuống mặt nước đen.
-* **Prompt chuẩn:**
-  > 9:16 vertical Hollywood Live-Action cinematic photorealistic image (35mm anamorphic film lens, deeply emotional dramatic night lighting, warm golden-orange firelight contrasting against cold deep-blue night sea and gently falling white snow, subtle film grain). Canon Pre-Timeskip First-Person POV of Monkey D. Luffy standing at the wet dark wooden railing of a ship on a calm pitch-black ocean at night as soft white snowflakes drift down through the air. At the lower foreground, Luffy's clenched tanned 17-year-old right hand grips the wet wooden railing tightly; the dark woven underside brim of his straw hat sits lowered slightly at the very top edge. Ahead across the dark rippling water, the unmistakable silhouette of the wooden caravel Going Merry with its white carved sheep figurehead is engulfed in solemn, glowing golden-orange flames illuminating the falling snowflakes and casting long shimmering fire reflections across the black sea. Photorealistic big-budget live-action movie still, deeply atmospheric and respectful, no text, no watermarks.
+| Slide | Ảnh Hoàn Thiện (`v3`) | Điểm đắt giá & Chi tiết nguyên tác đã kiểm định |
+| :---: | :---: | :--- |
+| **01** | ![Slide 1](01_going_merry_sheep_head.jpg) | **Bản `v4` chuẩn ảnh mẫu:** Luffy ngồi **khoanh chân trực tiếp trên đỉnh đầu cừu trắng khổng lồ của Going Merry** nằm ngay giữa 2 cặp sừng lớn, phía trước là dốc đầu cừu lao thẳng ra mặt biển sâu (hết phần boong gỗ thừa), tay phải giơ **cục thịt nướng hình trụ xiên xương 2 đầu (kiểu Style #3)**, áo gile đỏ + viền mặt dưới mũ rơm cực thật. |
+| **02** | ![Slide 2](02_crows_nest_going_merry.jpg) | **Bản `v4`:** Giữ nguyên góc nhìn từ Tổ Quạ duy nhất, cờ Jolly Roger vải thật và **5 thành viên đang sinh hoạt bên dưới (Nami, Sanji, Zoro, Usopp, Chopper)**, đồng thời **gắn đầu cừu trắng sừng cong Going Merry ngay mũi tàu rẽ sóng**! |
+| **03** | ![Slide 3](03_merry_dining_locked_fridge.jpg) | Luffy dùng **tay không** giật thẳng **cục thịt nướng hình trụ xiên xương 2 đầu (kiểu Style #3)**; cả băng **Zoro, Usopp, Chopper, Nami (đeo Log Pose) và Sanji** quây quần ăn tiệc sống động quanh bàn bên cạnh **tủ đá khóa xích** & **cần lái đầu cừu trắng**! |
+| **04** | ![Slide 4](04_knock_up_stream_skypiea.jpg) | **Bản `v6` khớp Slide 1 100%:** Chỉnh trực tiếp trên nền đầu cừu trắng trơn 3D bầu tròn + đôi tai + 2 sừng lớn + dáng ngồi khoanh chân của Slide 1 (bỏ hoàn toàn mào gà đỏ), tay trái bám chặt sừng ướt, tay phải giữ vành mũ rơm giữa cột nước Knock Up Stream dựng đứng xuyên mây rọi nắng vàng! |
+| **05** | ![Slide 5](05_gomu_gomu_pistol.jpg) | Cánh tay cao su **Gomu Gomu no Pistol** giãn dài vút qua xoáy gió nhắm thẳng chiến hạm Hải Quân đang bắn pháo; phía dưới boong có **Zoro rút kiếm & Usopp** sát cánh bên đại bác; viền mũ tối mờ nhòe sát mép trên. |
+| **06** | ![Slide 6](06_wanted_poster_sunset.jpg) | **Bản `v4` chuẩn nguyên tác:** Tờ truy nã ngược nắng hoàng hôn đúng từng ký tự (`WANTED / DEAD OR ALIVE / MONKEY·D·LUFFY / ฿ 30,000,000- / MARINE`) với **đúng tạo hình ảnh gốc** (Luffy cười tít mắt có sẹo dưới mắt trái, giơ bàn tay vẫy sát góc phải, **bóng sau gáy Usopp đội khăn xanh lọt vào góc dưới bên trái**!). |
+| **07** | ![Slide 7](07_crew_toast_night_deck.jpg) | Tiệc cụng ly đêm dưới đèn lồng & dải Ngân Hà — **đồng nhất 100% dàn cast Live-Action với Slide 3** (Zoro, Usopp, Chopper ngồi thùng gỗ, Nami đeo Log Pose, Sanji hút thuốc) cùng vại bia sủi bọt & xương thịt! |
+| **08** | ![Slide 8](08_bonus_farewell_going_merry.jpg) | **Bản `v5` chuẩn khung tranh gốc (Tập 312):** Luffy đứng trên **chiếc thuyền gỗ nhỏ** ngay sát mũi tàu **Going Merry** nguyên vẹn chuẩn kiến trúc, **góc nhìn từ dưới ngước lên (~50°)**, tay phải đưa ngọn đuốc gỗ cháy chạm thẳng vào cổ/mũi tàu ngay dưới **đầu cừu trắng mỉm cười phủ tuyết rơi**! |
 
 ---
 
-## 4. Kho ý tưởng slide dự phòng khác (Pre-Timeskip)
+## 3. Kịch bản & Prompt Chuẩn `v2` cho trọn bộ 8 Slide
 
-Nếu muốn đổi hoặc làm thêm **Phần 2 cho Luffy**, có thể dùng các cảnh sau:
-* **Câu cá trên mạn tàu gặp Vua Biển (Sea King):** Cần câu cong vút, cái bóng & vây lưng khổng lồ của quái vật biển trồi lên ngay dưới làn nước xanh sâu.
-* **Kích hoạt *Gear 2* (Enies Lobby):** Cúi nhìn hai nắm đấm chạm mặt đất đá nứt toác, làn da cánh tay ửng đỏ hồng bốc hơi nước trắng nghi ngút.
-* **Đứng trên đài hành quyết Loguetown giữa trời mưa giông:** Mưa tạt qua vành mũ rơm, sấm chớp rạch ngang bầu trời quảng trường.
-* **Cập bến Water 7 / Alabasta / Đảo mùa đông Drum:** Nhìn từ mũi tàu tiến vào thành phố kênh đào Water 7 hoặc sa mạc nắng cháy.
-* **Nằm võng ôm mũ rơm ngắm Ngân Hà trên boong đêm:** Kết thúc chill, tự do.
+### Slide 01 — "Ghế đặc quyền" ngồi khoanh chân trực tiếp trên đỉnh đầu cừu Going Merry (`01_going_merry_sheep_head.jpg`) — *Prompt v4 theo ảnh mẫu*
+* **Góc nhìn:** Ngồi **khoanh chân trực tiếp trên đỉnh vòm đầu cừu trắng khổng lồ** của Going Merry nằm lọt giữa 2 cặp sừng gỗ lớn hai bên đầu gối (không ngồi phía sau cổ cừu!), phía trước chỉ còn dốc trán cừu trắng lao thẳng ra mặt biển sâu 5m bên dưới; tay trái chống lên vòm trán cừu, tay phải giơ cục thịt hình trụ xiên xương 2 đầu.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic film still, 35mm anamorphic lens, golden-hour warm sunlight, teal-and-orange film grading, natural optical depth of field, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy sitting CROSS-LEGGED directly ON TOP OF the broad round weathered off-white painted wooden crown of Going Merry's giant sheep figurehead, nestled right BETWEEN the two massive curved dark-brown wooden sheep horns flanking his left and right knees, perched 5 meters high above surging ocean waves, looking forward and slightly downward (~30 degree pitch) with the golden horizon and a lush mountainous Grand Line island in the upper third. At the very top 6% edge ONLY, show a heavily out-of-focus dark backlit underside shadow sliver of a woven straw hat brim close to the brow — strictly NO hat crown, NO red ribbon, NO floating saucer hat. Bottom foreground: Luffy's youthful 17-year-old legs folded cross-legged (light blue denim shorts with fluffy white cuffs and tan woven straw zori sandals with dark straps) resting directly atop Merry's smooth curved chipped-white wooden sheep forehead; strictly NO wooden bow deck or planks in front of him — only the steep rounded white wooden slope of Merry's forehead dropping straight down into dizzying turquoise ocean and foaming white bow-waves 5 meters below! Flanking his far-left and far-right knees are Merry's two massive curved wooden horns arching up like armrests. Lower-left: Luffy's lean smooth-skinned tanned 17-year-old left hand resting palm-down on Merry's curved white wooden forehead for balance. Mid-right: his lean youthful right hand (subtle edge of sleeveless bright red cotton vest with gold button at bottom-right corner) joyfully raising a glistening, steaming, thick cylindrical cross-scored One Piece manga meat roast chunk pierced straight through by ONE thick knobby cream bone protruding out BOTH ends. Photorealistic $200M Netflix One Piece live-action movie still, zero cartoon outlines, no text, no watermarks.
 
 ---
 
-## 5. Gợi ý hoàn thiện đăng TikTok (Text, Caption & Hashtag)
+### Slide 02 — Từ Tổ Quạ duy nhất nhìn xuống toàn cảnh Going Merry (`02_crows_nest_going_merry.jpg`) — *Cần Remake v2*
+* **Góc nhìn:** Đứng trong **Tổ Quạ duy nhất** trên đỉnh cột buồm chính (~14m), nhìn dốc 65° xuống boong chính, cabin đuôi tàu, **3 cây quýt của Nami trên nóc cabin** và vệt sóng trắng phía sau; cờ đen Jolly Roger vải thật bay phần phật ngay sát bên trái.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic film still, 35mm anamorphic lens, warm late-afternoon golden sunlight, crisp maritime atmosphere, natural depth of field, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy standing high inside the single wooden Crow's Nest atop the Going Merry's central main mast (~14 meters high), leaning over the curved wooden railing and looking steeply downward (~65 degree high-angle POV) toward the main deck and rear stern of the ship. Strictly NO straw hat brim anywhere in frame (hat hangs behind his back on its cord). Strictly NO duplicate mast or second crow's nest in front of the viewer. Bottom foreground: weathered sun-bleached curved timber rim of the crow's nest basket, braided hemp rigging ropes descending below, Luffy's lean smooth-skinned tanned 17-year-old left hand firmly gripping the wooden rail (subtle glimpse of sleeveless bright red vest shoulder at bottom-left corner), with a tarnished antique brass spyglass resting beside his hand. Upper-left foreground fluttering vigorously beside the masthead in the bright sea breeze: a weathered, slightly frayed black canvas Straw Hat Pirates Jolly Roger flag with organically rippling folds and hand-painted white grinning skull wearing a yellow straw hat with red band and crossbones (authentic worn paint on real cloth, never flat digital clip-art). Steeply below across the sunlit ship: wooden plank main deck with coiled ropes, barrels, iron side cannons, twin wooden stairs leading up to the cozy white-and-warm-brown wooden stern cabin with brass portholes; growing directly atop the upper stern cabin roof are Nami's 3 lush full-sized green tangerine trees in rustic wooden planters heavy with bright glowing orange tangerines; behind them sits the small rear spar with its angled cream triangular lateen sail. Upper background: vast glittering emerald-teal sea with Going Merry's foaming white V-wake stretching to a sunlit horizon under towering cumulus clouds. Photorealistic live-action movie still, zero cartoon lines, no text, no watermarks.
 
-### Text chèn trên từng slide (dùng font gốc của TikTok)
+---
+
+### Slide 03 — Phòng ăn Going Merry, tiệc thịt tay không & Tủ lạnh khóa xích + Bẫy chuột (`03_merry_dining_locked_fridge.jpg`) — *Cần Remake v2*
+* **Góc nhìn:** Ngồi trước bàn ăn gỗ sồi trong khoang cabin đuôi tàu Going Merry, **dùng tay không** giật thẳng tảng thịt nướng bốc khói; phía sau là **cần lái đầu cừu trắng (*whipstaff*)**, tủ lạnh hàng hải cổ khóa xích nặng + **bẫy chuột khổng lồ** của Sanji, và tay vest đen Sanji bưng thêm chảo bít tết cùng làn khói thuốc mảnh.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic film still, 35mm anamorphic lens, warm golden afternoon ocean sunbeams slanting diagonally through round brass portholes illuminating drifting steam and dust motes, rich amber interior contrast, shallow depth of field, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy seated at the scarred rustic oak dining table inside the cozy curved-timber galley/lounge cabin of the Going Merry, diving eagerly BARE-HANDED into Sanji's steaming meat feast. Strictly NO straw hat brim at the top of the frame (hat rests behind his back indoors — show curved aged oak ship ceiling timbers overhead). Strictly NO fork or butter knife! Lower foreground: Luffy's lean, smooth-skinned, sun-tanned 17-year-old left hand (subtle bright red sleeveless vest edge at bottom-left corner) enthusiastically grabbing the protruding thick marrow bone of a gigantic glistening caramelized roasted meat shank, lifting it off a wooden platter as juices drip and hot steam rises; his right hand reaches greedily toward mountains of glazed BBQ ribs, roasted poultry, grilled giant prawns, and charred corn. Far right edge (pure POV, no face shown): Sanji's tailored black suit sleeve, crisp white French shirt cuff, and slender hand setting down an extra steaming cast-iron skillet of sizzling steak onto the table, with a delicate realistic curl of silver cigarette smoke drifting lazily through the sunbeam from off-camera right. Background (authentic Going Merry SBS interior): curved wooden ship ribs, hanging brass oil lamps, sunlit round portholes showing sparkling blue sea; rising near rear-center is Going Merry's iconic wooden whipstaff helm steering pole topped with a miniature carved white wooden sheep head; in the rear-left galley corner stands a rugged salt-worn cream-painted vintage nautical metal-and-wood ship icebox heavily fortified against Luffy with criss-crossed forged iron chains, steel bar, and a massive heavy brass padlock, PLUS a comically oversized wooden-and-steel mousetrap armed directly on the floorboards in front of the icebox door; rear-right galley counter with copper pots and cast-iron stove. Photorealistic Netflix One Piece practical-set movie still, zero cartoon outlines, no text, no watermarks.
+
+---
+
+### Slide 04 — Cưỡi cột nước khổng lồ *Knock Up Stream* (`04_knock_up_stream_skypiea.jpg`) — *Chuẩn hóa v6 trực tiếp trên nền đầu cừu Slide 1 (KHÔNG mào gà!)*
+* **Góc nhìn:** Dựng **trực tiếp trên đúng khuôn đầu cừu trắng 3D nguyên bản của Slide 1** (ngồi khoanh chân ướt sũng giữa 2 sừng lớn, **đầu cừu trắng trơn hoàn toàn giống Slide 1 — KHÔNG gắn mào gà đỏ hay đầu gà!**), tay trái bám chặt sừng trái, tay phải đưa lên giữ vành mũ rơm chống bão nước lao thẳng ~80° xuyên mây *Cumuloregalis*.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic blockbuster VFX film still, 35mm anamorphic lens, dramatic storm-dark teal and blinding golden god-ray contrast, wind-streaked ocean droplets on lens, vertical motion blur, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy seated directly ON TOP OF the exact same pure, clean, broad rounded 3D weathered off-white carved wooden Going Merry sheep head as Slide 1 (smooth domed white sheep head with sculpted white side ears and massive symmetrical curved brown spiral horns — strictly NO red rooster comb, NO chicken head, NO crest, NO narrow flat plank board!), drenched in rushing ocean spray as the Going Merry pitches nearly vertically (~80 degrees straight up!) riding the colossal Knock Up Stream toward Skypiea. Bottom foreground: Luffy's drenched cross-legged frayed light-blue denim shorts, zori sandals, and soaked bright red sleeveless vest with gold button. Mid-lower left: Luffy's wet tanned 17-year-old left hand gripping tightly onto the wet carved left brown sheep horn. Top-right: his wet right hand reaching up to clamp down the heavily out-of-focus dark backlit underside rim of his woven straw hat hugging only the top 6% edge (strictly NO visible hat crown, NO red ribbon, NO bow). Background: strictly NO flat ocean horizon — colossal skyscraper-wide vertical emerald-turquoise walls of roaring ocean water surging straight upward into monumental dark bruised-indigo Cumuloregalis storm clouds cracked wide open at top-center by blinding golden god-rays of sunlight. Photorealistic $200M Netflix One Piece live-action movie VFX still, zero cartoon outlines, no text, no watermarks.
+
+---
+
+### Slide 05 — Tung đấm cao su *Gomu Gomu no Pistol* (`05_gomu_gomu_pistol.jpg`) — *Nâng cấp v2*
+* **Góc nhìn:** Đứng trên boong mũi Going Merry trong gió biển, góc nhìn hơi xoay theo cánh tay phải kéo giãn dài 8 mét vút thẳng về phía chiến hạm Hải Quân ngoài khơi với vệt xoáy không khí điện ảnh.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic blockbuster VFX film still, 35mm anamorphic lens, blazing afternoon ocean sunlight, crisp directional motion blur, subtle anamorphic flare, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy launching a stretching rubber punch ("Gomu Gomu no Pistol") from the sunlit wooden foredeck of the Going Merry toward a distant white-and-blue Marine warship on the Grand Line. At the very top 6% edge ONLY, a heavily out-of-focus dark backlit underside shadow edge of his woven straw hat brim (strictly NO visible crown, NO red ribbon, NO floating saucer hat). Right foreground angled dramatically into deep perspective: Luffy's lean, sun-tanned 17-year-old right arm (hint of sleeveless bright red cotton vest at lower-right shoulder) impossibly stretched 8 meters straight forward like taut hyper-realistic living rubber with subtle stretched-skin sheen, terminating in a clenched fist rocketing through churning translucent white air-vortex shockwaves and sea mist. Lower-left foreground: Luffy's tanned left hand braced solidly on the weathered white-painted wooden gunwale beside coiled hemp ropes and a dark cast-iron cannon. Background: sparkling churning turquoise ocean and an imposing wooden Marine battleship flying blue seagull sails under towering golden-edged clouds. Photorealistic high-budget live-action VFX film still, zero cartoon outlines, no text, no watermarks.
+
+---
+
+### Slide 06 — Ngắm tờ Lệnh Truy Nã `30,000,000` Belly ngược nắng hoàng hôn *(Easter Egg Usopp!)* (`06_wanted_poster_sunset.jpg`) — *Nâng cấp v2*
+* **Góc nhìn:** Hai tay giơ tờ lệnh truy nã đầu tiên (`30,000,000` Belly) ngược nắng hoàng hôn rực rỡ xuyên qua thớ giấy cũ nhàu nát trên boong Going Merry — cài cắm chi tiết fan cứng **bóng sau gáy Usopp lọt vào góc ảnh chụp trên tờ truy nã**!
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic film still, 35mm anamorphic lens, blazing golden-hour ocean sunset, warm amber backlight shining directly through translucent textured parchment paper fibers, rich shallow depth of field, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy standing on the wooden deck of the Going Merry holding up his slightly crumpled, salt-stained cream parchment bounty poster with both lean, smooth-skinned, tanned 17-year-old hands against the glowing sunset sky. Strictly NO floating straw hat rim at top edge (clean golden sunset sky & soft-focus rigging overhead). The weathered printed poster clearly reads "WANTED", "DEAD OR ALIVE", "MONKEY D. LUFFY", "30,000,000-", and "MARINE" at the bottom, featuring a vintage sepia halftone photograph of a wildly grinning teenage boy in a straw hat — with the subtle hilarious canon Easter egg of the back of Usopp's curly dark head partially photobombing the far background corner of the photo! Soft-focus glittering golden ocean waves, weathered ship rigging, and a hint of Nami's sunlit tangerine leaves in the creamy background bokeh. Photorealistic live-action movie still, no modern fonts, no watermarks.
+
+---
+
+### Slide 07 — Tiệc cụng ly cùng cả băng dưới đèn lồng & trời sao (`07_crew_toast_night_deck.jpg`) — *Nâng cấp v3*
+* **Góc nhìn:** Đứng quanh bàn thùng gỗ giữa boong Going Merry ban đêm dưới ánh đèn lồng dầu vàng ấm và bầu trời Ngân Hà, tay phải Luffy giơ vại bia gỗ sủi bọt cụng mạnh cùng **Zoro, Nami (đeo Log Pose), Usopp, Sanji và Chopper** đang cười rạng rỡ nâng cốc quanh bàn (đồng nhất phong cách cast Live-Action với Slide 2 & Slide 3!).
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic film still, 35mm anamorphic lens, warm glowing amber ship-lantern light contrasting richly against deep starry indigo ocean night sky, creamy shallow depth of field, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy celebrating at night on the weathered wooden main deck of the Going Merry surrounded by his joyful live-action crewmates (matching the warm Netflix One Piece live-action cast look of Slide 3). Strictly NO straw hat brim at top edge. Center foreground: Luffy's lean smooth-skinned tanned 17-year-old right hand (hint of bright red sleeveless vest at lower-right) thrusts a hefty foaming wooden pirate tankard forward to clink energetically in the glowing center of the frame with the raised mugs of his crewmates gathered happily around the rustic wooden barrel table — left side: green-haired Zoro in white shirt and green haramaki grinning while clinking a large wooden sake mug, and curly-haired Usopp with brass goggles pushed up on his bandana laughing loudly; center-left perched high on a wooden crate: adorable photorealistic furry brown reindeer Chopper wearing his soft pink hat with white X joyfully lifting a small wooden mug; right side: short orange-haired Nami wearing her glass Log Pose bracelet smiling warmly lifting a sparkling cup, and blonde Sanji in a crisp black tailored suit with a faint wisp of cigarette smoke raising his glass! Golden splashes of drink catch warm lantern light; on the barrel table below sit gnawed thick bone-in manga-meat bones and feast leftovers; overhead hang swaying glowing oil lanterns, dark wooden mast rigging, and a breathtaking starry Milky Way ocean sky. Photorealistic $200M live-action movie still, zero cartoon lines, no text, no watermarks.
+
+---
+
+### Slide 08 — *[Ending cảm xúc chuẩn Tập 312]* Đứng trên thuyền nhỏ cạnh Going Merry ngước lên châm đuốc vào mũi đầu cừu (`08_bonus_farewell_going_merry.jpg`) — *Chuẩn hóa v5 theo ảnh mẫu*
+* **Góc nhìn chuẩn khung tranh gốc:** Luffy **đứng trên 1 con thuyền gỗ nhỏ** ngay sát mũi tàu **Going Merry** (1 con tàu Caravel hoàn chỉnh chuẩn kiến trúc, thấy rõ **đầu cừu trắng Going Merry** sừng sững góc trên trái!), **góc nhìn từ dưới ngước lên (~50°)**; tay đưa **ngọn đuốc gỗ cháy chạm thẳng vào phần mũi/cổ gỗ ngay dưới đầu cừu**, cột lửa vàng bùng thẳng lên trong màn tuyết rơi.
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic masterpiece film still, 35mm anamorphic lens, deeply heartbreaking dramatic low-angle night cinematography (~50-degree upward gaze from water level!), warm roaring golden-orange firelight illuminating snow-dusted chipped-white ship timber against a freezing dark-indigo snowy night sky and drifting sea mist, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy STANDING upright inside a small dark wooden boat pulled right alongside the bow of ONE single architecturally accurate wooden caravel Going Merry at night during her Viking funeral (One Piece Episode 312 / Chapter 430). At the very top 6% edge ONLY, a heavily out-of-focus dark backlit underside shadow sliver of his straw hat brim angled upward as he gazes up at Merry (strictly NO visible hat crown, NO red ribbon, NO floating saucer hat). Foreground looking steeply UPWARD from the small boat: Luffy's soot-smudged, trembling tanned 17-year-old arm (hint of bright red sleeveless vest shoulder at bottom-right) reaching upward and forward, pressing a burning handmade wooden torch directly against Going Merry's weathered wooden bow prow right underneath her bow cannon and white carved sheep neck — igniting a tall, vivid roaring column of golden-orange fire rising straight upward past the scarred wooden bow planks and white rails! Towering unmistakably high in the upper-left to upper-center viewed from below against the snowy night sky: ONE clean, cohesive, structurally accurate Going Merry wooden caravel bow crowned by her iconic weathered chipped-white carved wooden SHEEP FIGUREHEAD (gentle smiling wooden snout, sculpted ears, symmetrical curved brown horns — clearly visible and warmly illuminated from beneath by the rising golden flames!) with her single weathered wooden mast & crow's nest receding behind into pale sea fog as hundreds of white snowflakes drift down; extreme bottom edge shows the wet dark wooden rim of the small boat resting on dark rippling winter water. Oscar-caliber $200M Netflix One Piece live-action cinema still, zero duplicate hull walls, zero cartoon outlines, no text, no watermarks.
+
+---
+
+### Slide 09 — *[Bonus kinh điển]* Vừa đấm sập cổng Công viên Arlong — *"Đứa nào là Arlong?!"* (`09_arlong_park_gate_smash.jpg`) — *Chờ server hết nghẽn 503*
+* **Góc nhìn chuẩn Tập 37 / Chap 81:** Ngay khoảnh khắc Luffy vừa đấm vỡ nát 2 cánh cổng gỗ & vòm đá **Arlong Park** tung bụi mù giữa nắng trưa; **tuyệt đối KHÔNG đội mũ rơm** (vừa gửi lại trên đầu Nami!), nắm đấm phải siết chặt phủ bụi đá + viền áo gile đỏ; hai bên cánh là **Zoro, Usopp (trái) và Sanji (phải)** bình thản bước qua làn bụi tiến vào hồ bơi xanh & tòa tháp **Arlong Park** nơi Arlong cùng băng Người Cá đang giật mình đứng dậy!
+* **Prompt `v2`:**
+  > 9:16 vertical Hollywood Live-Action cinematic blockbuster film still, 35mm anamorphic lens, blazing high-noon tropical sunlight piercing thick golden swirling clouds of shattered limestone dust and flying wooden splinters, dramatic heroic depth, subtle anamorphic sun flare, fine 35mm film grain. Canon First-Person POV of 17-year-old Monkey D. Luffy in the exact legendary instant right after he smashed down the massive front gate of Arlong Park ("Which one of you is Arlong?!" — One Piece Episode 37 / Chapter 81). STRICTLY NO straw hat brim at the top edge (Luffy just left his straw hat on Nami's head — pure blazing sunlit sky, crumbling stone archway, and swirling dust overhead!). Lower-right foreground: Luffy's lean, smooth-skinned, sun-tanned 17-year-old right fist (knuckles scraped and dusted in pale stone powder, hint of sleeveless bright red cotton vest with gold button at bottom-right corner) clenched fiercely with quiet simmering fury pulling back from the gate impact; lower-left foreground: his clenched left fist steadied tensely at his side. Framing left, right, and ground around him: colossal smashed wooden double doors blown completely off iron hinges lying shattered across cobblestones amid hanging clouds of sun-drenched dust and wood shards. Stepping coolly through the dust flanking his peripheral vision (matching Slide 3 live-action cast): green-haired Zoro (white shirt, green haramaki, hand on white sword hilt) and Usopp (bandana & goggles) on the far left; blonde Sanji (tailored black suit, white shirt, curling cigarette smoke, hands in pockets) on the far right. Ahead through the shattered gateway: turquoise stone-rimmed swimming pool, tropical palms, towering multi-tiered Arlong Park pagoda tower flying a saw-shark banner, dozens of shocked blue-and-gray live-action Fish-Man pirates scrambling up around the towering menacing silhouette of Arlong (saw-shark Fish-Man with serrated saw-nose) rising from his throne staring straight back through the dust! Photorealistic $200M Netflix One Piece live-action movie still, zero cartoon outlines, no text, no watermarks.
+
+---
+
+## 4. Text chèn TikTok, Caption & Hashtag
+
+### Text trên từng slide (thêm bằng font gốc của TikTok)
 1. **Slide 1:** `POV: Bạn mở mắt ra và đang ngồi trên "ghế đặc quyền" của Vua Hải Tặc...`
 2. **Slide 2:** `Ngôi nhà đầu tiên trên đại dương — Going Merry.`
-3. **Slide 3:** `Bữa trưa của Sanji... và chiếc tủ lạnh không bao giờ mở nổi.`
-4. **Slide 4:** `Ai bảo Đảo Trên Trời không có thật? Giữ chặt sừng Merry nào!`
+3. **Slide 3:** `Tiệc thịt của Sanji... và chiếc tủ lạnh không bao giờ cạy nổi.`
+4. **Slide 4:** `Ai bảo Đảo Trên Trời không có thật? Giữ chặt mũ nào!`
 5. **Slide 5:** `Gomu Gomu no... PISTOL!`
 6. **Slide 6:** `30.000.000 Belly đầu tiên. Hành trình mới chỉ bắt đầu.`
-7. **Slide 7:** `Không gì tuyệt hơn thịt nướng và đồng đội dưới bầu trời sao.`
-8. **Slide 8 *(nếu dùng kết cảm xúc)*:** `Cảm ơn cậu vì đã đưa chúng tớ đi xa đến thế... Merry.`
+7. **Slide 7:** `Thịt nướng, đồng đội và bầu trời sao giữa Đại Hải Trình.`
+8. **Slide 8:** `Cảm ơn cậu vì đã đưa chúng tớ đi xa đến thế... Merry.`
+9. **Slide 9:** `Đứa nào là Arlong?!`
 
-### Gợi ý Caption & Hashtag
-* **Caption:** `Nếu một ngày bạn thức dậy qua đôi mắt của Monkey D. Luffy thời tàu Going Merry... 🏴‍☠️🍖 Bạn nhận ra được bao nhiêu chi tiết nguyên tác trong bộ ảnh này? Comment nhân vật tiếp theo bạn muốn xem POV nhé! 👇`
+### Caption & Hashtag
+* **Caption:** `Nếu một ngày bạn thức dậy qua đôi mắt của Monkey D. Luffy thời tàu Going Merry... 🏴‍☠️🍖 Soi kỹ Slide 3, Slide 6 và Slide 7 — bạn tìm thấy đủ các chi tiết nguyên tác chưa? Tập 2 bạn muốn xem POV Zoro hay Sanji trước? 👇`
 * **Hashtags:** `#OnePiece #Luffy #GoingMerry #POVAnime #AnimePOV #OnePieceLiveAction #OnePieceVietnam #AnimeTikTok #VuaHaiTac`
-* **Gợi ý nhạc nền TikTok:** Bản piano/violin cover của *We Are!* hoặc *Binks' Sake* (nếu kết vui Slide 7), hoặc bản piano *Dear Friends / Memories* (nếu dùng kết cảm xúc Slide 8).
+* **Nhạc nền đề xuất:** *We Are!* (Piano/Violin) hoặc *Dear Friends / Memories* (Piano) cho mạch cảm xúc kết ở Slide 8.
