@@ -21,10 +21,10 @@ Dự án xây dựng loạt bài đăng **TikTok Photo Mode (trượt ảnh dọ
 
 | Tập | Thành viên | Vai trò | Tầm mắt POV | Chữ ký nhận diện tiền cảnh (Không lộ mặt) | Kịch bản & Prompt `v2` | Trạng thái Ảnh |
 | :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **01** | **Monkey D. Luffy** | Thuyền trưởng | 172 cm | Tay thiếu niên 17t rám nắng, gile đỏ, đầu cừu Merry, cục thịt anime xiên xương | [luffy_going_merry/README.md](luffy_going_merry/README.md) | **HOÀN TẤT 8/8 SLIDE (Sẵn sàng đăng TikTok!)** |
-| **02** | **Roronoa Zoro** | Kiếm sĩ | 178 cm | Tay sẹo chai kiếm sĩ, băng đen, **3 kiếm chuẩn** (*Wado, Kitetsu, Shusui*), góc nhìn ngậm kiếm *Santoryu* | [02_zoro/README.md](02_zoro/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
-| **03** | **Nami** | Hoa tiêu | 169 cm | Tay nữ mảnh đeo **Log Pose cầu thủy tinh**, mép xăm quýt-chong chóng, *Clima-Tact*, 3 cây quýt | [03_nami/README.md](03_nami/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
-| **04** | **Usopp (Sogeking)** | Xạ thủ | 174 cm | Tay dán băng dính bụi thuốc súng, **góc nhìn qua khe mặt nạ Sogeking**, ná *Kabuto*, *Klabautermann* | [04_usopp/README.md](04_usopp/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
+| **01** | **Monkey D. Luffy** | Thuyền trưởng | 172 cm | Tay thiếu niên 17t rám nắng, gile đỏ, đầu cừu Merry, cục thịt anime xiên xương | [luffy_going_merry/README.md](luffy_going_merry/README.md) | **HOÀN TẤT 11/11 SLIDE (Sẵn sàng đăng TikTok!)** |
+| **02** | **Roronoa Zoro** | Kiếm sĩ | 178 cm | Tay sẹo chai kiếm sĩ, băng đen, **3 kiếm chuẩn** (*Wado, Kitetsu, Shusui*), góc nhìn ngậm kiếm *Santoryu* | [02_zoro/README.md](02_zoro/README.md) | **HOÀN TẤT 8/8 SLIDE (Sẵn sàng đăng TikTok!)** |
+| **03** | **Nami** | Hoa tiêu | 169 cm | Tay nữ mảnh đeo **Log Pose cầu thủy tinh**, mép xăm quýt-chong chóng, *Clima-Tact*, 3 cây quýt | [03_nami/README.md](03_nami/README.md) | **HOÀN TẤT 8/8 SLIDE (Sẵn sàng đăng TikTok!)** |
+| **04** | **Usopp (Sogeking)** | Xạ thủ | 174 cm | Tay dán băng dính bụi thuốc súng, **góc nhìn qua khe mặt nạ Sogeking**, ná *Kabuto*, *Klabautermann* | [04_usopp/README.md](04_usopp/README.md) | **2/8 ảnh hoàn tất** (`Slide 1–2`) + 6 slide còn lại |
 | **05** | **Vinsmoke Sanji** | Đầu bếp | 177 cm | Tay sạch không sẹo, vest đen cổ tay trắng, làn khói thuốc mảnh, bật lửa vàng, chân rực lửa *Diable Jambe* | [05_sanji/README.md](05_sanji/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
 | **06** | **Tony Tony Chopper** | Bác sĩ | **90 cm** | **Tầm mắt thấp 90cm**, **đôi móng guốc tuần lộc phủ lông nâu**, *Rumble Ball*, kẹo bông, tuyết hoa anh đào | [06_chopper/README.md](06_chopper/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
 | **07** | **Nico Robin** | Khảo cổ học | 188 cm | Tay thanh mảnh, cánh hoa hồng phấn *Hana Hana* nở tay tả thực, bia đá *Poneglyph*, còng sắt Enies Lobby | [07_robin/README.md](07_robin/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
@@ -70,26 +70,52 @@ tiktok-creation/
 
 ---
 
-## 5. Gallery Ảnh đã Render Chuẩn Live-Action (17/80 Slide — ĐỦ 10/10 THÀNH VIÊN BĂNG MŨ RƠM!)
+## 5. Gallery Ảnh đã Render Chuẩn Live-Action (35/83 Slide — HOÀN TẤT TẬP 01 LUFFY 11/11 + TẬP 02 ZORO 8/8 + TẬP 03 NAMI 8/8, TẬP 04 USOPP 2/8 & ĐỦ 10/10 THÀNH VIÊN!)
 
-### Tập 01 — Monkey D. Luffy (HOÀN TẤT 8/8 Slide — Sẵn sàng đăng TikTok!)
+### Tập 01 — Monkey D. Luffy (HOÀN TẤT 11/11 Slide — Đúng Thứ Tự Thời Gian Phim!)
 
-| Slide 1: Đầu cừu & Thịt anime | Slide 2: Tổ Quạ & Đầu cừu + Cả băng | Slide 3: Phòng ăn cả băng & Tủ khóa | Slide 4: Knock Up Stream |
-| :---: | :---: | :---: | :---: |
-| ![Luffy 1](luffy_going_merry/01_going_merry_sheep_head.jpg) | ![Luffy 2](luffy_going_merry/02_crows_nest_going_merry.jpg) | ![Luffy 3](luffy_going_merry/03_merry_dining_locked_fridge.jpg) | ![Luffy 4](luffy_going_merry/04_knock_up_stream_skypiea.jpg) |
-
-| Slide 5: Gomu Gomu no Pistol | Slide 6: Lệnh truy nã 30M (+ Usopp!) | Slide 7: Tiệc cụng ly đêm trời sao | Slide 8: Đứng xuồng đốt đầu cừu Merry |
-| :---: | :---: | :---: | :---: |
-| ![Luffy 5](luffy_going_merry/05_gomu_gomu_pistol.jpg) | ![Luffy 6](luffy_going_merry/06_wanted_poster_sunset.jpg) | ![Luffy 7](luffy_going_merry/07_crew_toast_night_deck.jpg) | ![Luffy 8](luffy_going_merry/08_bonus_farewell_going_merry.jpg) |
-
-### Đủ 9 Thành Viên Còn Lại — Hero Slide 1 (Ghép cùng Luffy Slide 1 thành trọn bộ 10/10 Băng Mũ Rơm!)
-
-| Tập 02: Roronoa Zoro | Tập 03: Nami | Tập 04: Usopp (Sogeking) | Tập 05: Vinsmoke Sanji |
-| :---: | :---: | :---: | :---: |
-| ![Zoro 1](02_zoro/01_crows_nest_weights.jpg) | ![Nami 1](03_nami/01_tangerine_grove_sunrise.jpg) | ![Usopp 1](04_usopp/01_sogeking_mask_world_gov_flag.jpg) | ![Sanji 1](05_sanji/01_galley_precision_knife_fish.jpg) |
-
-| Tập 06: Tony Tony Chopper | Tập 07: Nico Robin | Tập 08: Franky | Tập 09: Brook | Tập 10: Jinbe |
+| Slide 0: Làng Foosha & Tàu Red Force (Tập 4) | Slide 1: Đầu cừu & Thịt anime (Tập 17) | Slide 2: Đấm sập cổng Arlong Park (Tập 37) | Slide 3: Lệnh truy nã 30M + Usopp (Tập 45) | Slide 4: Gomu Gomu no Pistol (Tập 45–61) |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Chopper 1](06_chopper/01_sickbay_mortar_herbs.jpg) | ![Robin 1](07_robin/01_skypiea_poneglyph_golden_bell.jpg) | ![Franky 1](08_franky/01_suuuuper_star_pose.jpg) | ![Brook 1](09_brook/01_florian_triangle_violin.jpg) | ![Jinbe 1](10_jinbe/01_green_room_tsunami_helm.jpg) |
+| ![Luffy 0](luffy_going_merry/00_foosha_village_red_force.jpg) | ![Luffy 1](luffy_going_merry/01_going_merry_sheep_head.jpg) | ![Luffy 2](luffy_going_merry/02_arlong_park_gate_smash.jpg) | ![Luffy 3](luffy_going_merry/03_wanted_poster_sunset.jpg) | ![Luffy 4](luffy_going_merry/04_gomu_gomu_pistol.jpg) |
+
+| Slide 5: Tổ Quạ & Cả băng 6 người (Tập 91+) | Slide 6: Phòng ăn & Tủ lạnh khóa xích | Slide 7: Tiệc cụng ly đêm trời sao | Slide 8: Knock Up Stream (Tập 152) | Slide 9: Đặt chân đến Skypiea (Tập 154) | Slide 10: Tiễn biệt Going Merry (Tập 312) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| ![Luffy 5](luffy_going_merry/05_crows_nest_going_merry.jpg) | ![Luffy 6](luffy_going_merry/06_merry_dining_locked_fridge.jpg) | ![Luffy 7](luffy_going_merry/07_crew_toast_night_deck.jpg) | ![Luffy 8](luffy_going_merry/08_knock_up_stream_skypiea.jpg) | ![Luffy 9](luffy_going_merry/09_skypiea_arrival_white_sea.jpg) | ![Luffy 10](luffy_going_merry/10_farewell_going_merry.jpg) |
+
+### Tập 02 — Roronoa Zoro (HOÀN TẤT 8/8 Slide — Sẵn sàng đăng TikTok!)
+
+| Slide 1: Tập tạ Tháp Tổ Quạ | Slide 2: Boong Going Merry & 3 Kiếm | Slide 3: Lạc đường cầm ngược bản đồ | Slide 4: Lau Hắc Kiếm Shusui |
+| :---: | :---: | :---: | :---: |
+| ![Zoro 1](02_zoro/01_crows_nest_weights.jpg) | ![Zoro 2](02_zoro/02_sunny_deck_nap_swords.jpg) | ![Zoro 3](02_zoro/03_lost_in_alley_gag.jpg) | ![Zoro 4](02_zoro/04_polishing_three_katanas.jpg) |
+
+| Slide 5: Tam Kiếm Phái vs Mr. 1 | Slide 6: Lời thề Wado Ichimonji | Slide 7: Tiệc rượu đêm cả băng (+ Robin) | Slide 8: Nothing Happened vs Kuma |
+| :---: | :---: | :---: | :---: |
+| ![Zoro 5](02_zoro/05_santoryu_oni_giri.jpg) | ![Zoro 6](02_zoro/06_wado_ichimonji_promise.jpg) | ![Zoro 7](02_zoro/07_sake_drink_crew.jpg) | ![Zoro 8](02_zoro/08_nothing_happened_thriller_bark.jpg) |
+
+### Tập 03 — Nami (HOÀN TẤT 8/8 Slide — Sẵn sàng đăng TikTok!)
+
+| Slide 1: Vườn quýt bình minh | Slide 2: Phòng Hải đồ vẽ bản đồ | Slide 3: Đếm tiền Beri & Rương kho báu | Slide 4: Kim Log Pose chỉ lên trời bão |
+| :---: | :---: | :---: | :---: |
+| ![Nami 1](03_nami/01_tangerine_grove_sunrise.jpg) | ![Nami 2](03_nami/02_navigation_room_world_map.jpg) | ![Nami 3](03_nami/03_counting_beri_treasure.jpg) | ![Nami 4](03_nami/04_log_pose_storm_reading.jpg) |
+
+| Slide 5: Clima-Tact Thunderbolt Tempo | Slide 6: Quả quýt & Chong chóng giấy | Slide 7: Cocktail Sanji & Bộ 3 câu cá | Slide 8: Bản đồ Thế giới trên Going Merry |
+| :---: | :---: | :---: | :---: |
+| ![Nami 5](03_nami/05_clima_tact_thunderbolt.jpg) | ![Nami 6](03_nami/06_tangerine_pinwheel_memory.jpg) | ![Nami 7](03_nami/07_deck_lounger_sanji_drink.jpg) | ![Nami 8](03_nami/08_unfinished_world_chart_horizon.jpg) |
+
+### Tập 04 — Usopp (Sogeking) (2/8 Slide đã hoàn tất — 6 Slide còn lại đang hoàn thiện)
+
+| Slide 1: Qua khe mắt mặt nạ Sogeking | Slide 2: Xưởng chế tạo & Vỏ ốc Dial |
+| :---: | :---: |
+| ![Usopp 1](04_usopp/01_sogeking_mask_world_gov_flag.jpg) | ![Usopp 2](04_usopp/02_usopp_workshop_dials_tools.jpg) |
+
+### Đủ 6 Thành Viên Còn Lại — Hero Slide 1 (Ghép cùng Tập 01–04 thành trọn bộ 10/10 Băng Mũ Rơm!)
+
+| Tập 05: Vinsmoke Sanji | Tập 06: Tony Tony Chopper | Tập 07: Nico Robin |
+| :---: | :---: | :---: |
+| ![Sanji 1](05_sanji/01_galley_precision_knife_fish.jpg) | ![Chopper 1](06_chopper/01_sickbay_mortar_herbs.jpg) | ![Robin 1](07_robin/01_skypiea_poneglyph_golden_bell.jpg) |
+
+| Tập 08: Franky | Tập 09: Brook | Tập 10: Jinbe |
+| :---: | :---: | :---: |
+| ![Franky 1](08_franky/01_suuuuper_star_pose.jpg) | ![Brook 1](09_brook/01_florian_triangle_violin.jpg) | ![Jinbe 1](10_jinbe/01_green_room_tsunami_helm.jpg) |
 
 *Xem chi tiết báo cáo audit lỗi cũ & 8 prompt `v2` nâng cấp tại [luffy_going_merry/README.md](luffy_going_merry/README.md). Xem so sánh 4 phong cách thử nghiệm tại [luffy_style_test/README.md](luffy_style_test/README.md).*
