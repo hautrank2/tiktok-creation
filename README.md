@@ -24,7 +24,7 @@ Dự án xây dựng loạt bài đăng **TikTok Photo Mode (trượt ảnh dọ
 | **01** | **Monkey D. Luffy** | Thuyền trưởng | 172 cm | Tay thiếu niên 17t rám nắng, gile đỏ, đầu cừu Merry, cục thịt anime xiên xương | [luffy_going_merry/README.md](luffy_going_merry/README.md) | **HOÀN TẤT 11/11 SLIDE (Sẵn sàng đăng TikTok!)** |
 | **02** | **Roronoa Zoro** | Kiếm sĩ | 178 cm | Tay sẹo chai kiếm sĩ, băng đen, **3 kiếm chuẩn** (*Wado, Kitetsu, Shusui*), góc nhìn ngậm kiếm *Santoryu* | [02_zoro/README.md](02_zoro/README.md) | **HOÀN TẤT 8/8 SLIDE (Sẵn sàng đăng TikTok!)** |
 | **03** | **Nami** | Hoa tiêu | 169 cm | Tay nữ mảnh đeo **Log Pose cầu thủy tinh**, mép xăm quýt-chong chóng, *Clima-Tact*, 3 cây quýt | [03_nami/README.md](03_nami/README.md) | **HOÀN TẤT 8/8 SLIDE (Sẵn sàng đăng TikTok!)** |
-| **04** | **Usopp (Sogeking)** | Xạ thủ | 174 cm | Tay dán băng dính bụi thuốc súng, **góc nhìn qua khe mặt nạ Sogeking**, ná *Kabuto*, *Klabautermann* | [04_usopp/README.md](04_usopp/README.md) | **2/8 ảnh hoàn tất** (`Slide 1–2`) + 6 slide còn lại |
+| **04** | **Usopp (Sogeking)** | Xạ thủ | 174 cm | Tay dán băng dính bụi thuốc súng, **góc nhìn qua khe mặt nạ Sogeking**, ná *Kabuto*, *Klabautermann* | [04_usopp/README.md](04_usopp/README.md) | **3/8 ảnh hoàn tất** (`Slide 1–3`) + 5 slide còn lại |
 | **05** | **Vinsmoke Sanji** | Đầu bếp | 177 cm | Tay sạch không sẹo, vest đen cổ tay trắng, làn khói thuốc mảnh, bật lửa vàng, chân rực lửa *Diable Jambe* | [05_sanji/README.md](05_sanji/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
 | **06** | **Tony Tony Chopper** | Bác sĩ | **90 cm** | **Tầm mắt thấp 90cm**, **đôi móng guốc tuần lộc phủ lông nâu**, *Rumble Ball*, kẹo bông, tuyết hoa anh đào | [06_chopper/README.md](06_chopper/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
 | **07** | **Nico Robin** | Khảo cổ học | 188 cm | Tay thanh mảnh, cánh hoa hồng phấn *Hana Hana* nở tay tả thực, bia đá *Poneglyph*, còng sắt Enies Lobby | [07_robin/README.md](07_robin/README.md) | **1/8 ảnh hoàn tất** (`Slide 1`) + 7 slide chờ quota |
@@ -70,7 +70,7 @@ tiktok-creation/
 
 ---
 
-## 5. Gallery Ảnh đã Render Chuẩn Live-Action (35/83 Slide — HOÀN TẤT TẬP 01 LUFFY 11/11 + TẬP 02 ZORO 8/8 + TẬP 03 NAMI 8/8, TẬP 04 USOPP 2/8 & ĐỦ 10/10 THÀNH VIÊN!)
+## 5. Gallery Ảnh đã Render Chuẩn Live-Action (36/83 Slide — HOÀN TẤT TẬP 01 LUFFY 11/11 + TẬP 02 ZORO 8/8 + TẬP 03 NAMI 8/8, TẬP 04 USOPP 3/8 & ĐỦ 10/10 THÀNH VIÊN!)
 
 ### Tập 01 — Monkey D. Luffy (HOÀN TẤT 11/11 Slide — Đúng Thứ Tự Thời Gian Phim!)
 
@@ -102,11 +102,11 @@ tiktok-creation/
 | :---: | :---: | :---: | :---: |
 | ![Nami 5](03_nami/05_clima_tact_thunderbolt.jpg) | ![Nami 6](03_nami/06_tangerine_pinwheel_memory.jpg) | ![Nami 7](03_nami/07_deck_lounger_sanji_drink.jpg) | ![Nami 8](03_nami/08_unfinished_world_chart_horizon.jpg) |
 
-### Tập 04 — Usopp (Sogeking) (2/8 Slide đã hoàn tất — 6 Slide còn lại đang hoàn thiện)
+### Tập 04 — Usopp (Sogeking) (3/8 Slide đã hoàn tất — 5 Slide còn lại đang hoàn thiện)
 
-| Slide 1: Qua khe mắt mặt nạ Sogeking | Slide 2: Xưởng chế tạo & Vỏ ốc Dial |
-| :---: | :---: |
-| ![Usopp 1](04_usopp/01_sogeking_mask_world_gov_flag.jpg) | ![Usopp 2](04_usopp/02_usopp_workshop_dials_tools.jpg) |
+| Slide 1: Qua khe mắt mặt nạ Sogeking | Slide 2: Xưởng chế tạo & Vỏ ốc Dial | Slide 3: Vẽ cờ Mũ Rơm trên Going Merry |
+| :---: | :---: | :---: |
+| ![Usopp 1](04_usopp/01_sogeking_mask_world_gov_flag.jpg) | ![Usopp 2](04_usopp/02_usopp_workshop_dials_tools.jpg) | ![Usopp 3](04_usopp/03_painting_jolly_roger_sail.jpg) |
 
 ### Đủ 6 Thành Viên Còn Lại — Hero Slide 1 (Ghép cùng Tập 01–04 thành trọn bộ 10/10 Băng Mũ Rơm!)
 

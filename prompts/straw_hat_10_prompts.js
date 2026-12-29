@@ -3,13 +3,13 @@ window.STRAW_HAT_CATALOG = {
     "series":  "Series 1 — One Piece: 10 Straw Hat Pirates Live-Action POV",
     "styleRef":  "luffy_style_test/2_cinematic.jpg",
     "styleName":  "Hollywood Live-Action Cinematic (#2) — 35mm Anamorphic 9:16",
-    "generatedAt":  "2026-12-29T16:46:47+07:00",
+    "generatedAt":  "2026-12-29T17:03:58+07:00",
     "summary":  {
                     "totalEpisodes":  10,
                     "totalSlides":  83,
-                    "renderedV2Images":  35,
+                    "renderedV2Images":  36,
                     "needsRemakeV2":  0,
-                    "pendingNewRender":  48
+                    "pendingNewRender":  47
                 },
     "episodes":  [
                      {
@@ -320,7 +320,7 @@ window.STRAW_HAT_CATALOG = {
                                             "title":  "Tự tay vẽ lá cờ Hải tặc Mũ Rơm lên cánh buồm Going Merry cùng Luffy \u0026 Chopper háo hức ngắm nhìn",
                                             "fileName":  "03_painting_jolly_roger_sail.jpg",
                                             "relativePath":  "04_usopp/03_painting_jolly_roger_sail.jpg",
-                                            "status":  "pending_render",
+                                            "status":  "rendered_v2",
                                             "tiktokOverlay":  "Lá cờ đầu tiên của băng Mũ Rơm? Chính tay thiên tài hội họa này vẽ đấy!",
                                             "promptV2":  "9:16 vertical $200M Hollywood Live-Action cinematic film still, 35mm anamorphic lens, bright warm golden afternoon ocean sunlight, tactile heavy cream woven canvas sailcloth and glistening wet paint textures, natural optical depth of field, fine Kodak 35mm film grain. Canon First-Person POV of 17-year-old Usopp kneeling on the sunlit weathered oak main deck of the EXACT compact wooden caravel GOING MERRY (strictly NOT a generic dark pirate galleon!) facing forward toward the bow while painting the Straw Hat Pirates\u0027 iconic Jolly Roger directly onto the massive unrolled cream canvas mainsail spread flat across the wooden planks. STRICTLY PURE FIRST-PERSON POV (no face, no head, no torso of Usopp in frame). BOTTOM FOREGROUND: Usopp\u0027s paint-splattered tanned youthful hands extending naturally from the bottom edges (matching Slide 2 — worn blue-and-white striped cloth wristband on his left wrist, cloth adhesive bandages on his left thumb and right index finger, flecks of black and yellow paint on skin): his right hand firmly grips a thick wooden bristle paintbrush dripping glossy black nautical paint, carefully finishing the bold curved grin of the hand-painted Straw Hat Jolly Roger (white grinning skull wearing a bright yellow straw hat with red ribbon band and crossed bones painted directly on textured heavy cream sailcloth with authentic visible handmade brush strokes, never flat digital clip-art!); his left hand steadies the canvas edge beside battered open metal tin cans of black, yellow, and red paint, spare brushes, and paint-stained rags resting on the oak deck. MIDGROUND — LUFFY \u0026 CHOPPER WATCHING IN EXCITED WONDER ACROSS THE SAIL (matching the exact Netflix One Piece live-action cast outfits, hair, and proportions of Episodes 1–3): crouching and leaning forward eagerly just past the top edge of the painted canvas sail on Going Merry\u0027s sunlit wooden deck are TWO unmistakably joyful crewmates admiring Usopp\u0027s artwork — on the LEFT, 17-year-old Monkey D. Luffy (messy dark wavy hair under his iconic rounded woven yellow straw hat with bold red ribbon band, sleeveless open crimson-red button-up vest, cuffed frayed blue denim shorts, woven straw sandals) squatting with hands braced excitedly on his knees beaming down with a huge thrilled grin at the freshly painted Jolly Roger; right beside him on the RIGHT, adorable ~90cm photorealistic furry light-brown live-action reindeer Tony Tony Chopper (oversized soft-pink top hat with bold white X emblem, small real furry brown reindeer antlers poking from the sides, burgundy-maroon shorts) leaning eagerly forward wide-eyed with both tiny furry hooves resting near the edge of the canvas in pure amazement! MIDGROUND-TO-BACKGROUND — EXACT GOING MERRY ARCHITECTURE \u0026 SHEEP FIGUREHEAD: surrounding them is the unmistakable compact caravel GOING MERRY — warm weathered oak deck planks, wooden deck grate, coiled hemp ropes, iron side cannons, chipped off-white painted wooden side balustrades with turned vertical wooden balusters/spindles, short wooden steps rising to the curved chipped-white bow rail, tall rigging ropes and furled cream sails overhead, and rising prominently dead-center at the bow beyond Luffy and Chopper is Going Merry\u0027s iconic weathered chipped-white carved wooden SHEEP FIGUREHEAD with its symmetrical curved brown wooden spiral horns jutting out over the glittering bright-blue ocean waves under fluffy sunlit white clouds. Photorealistic $200M Netflix One Piece live-action movie still, zero cartoon outlines, no text overlays, no watermarks."
                                         },
